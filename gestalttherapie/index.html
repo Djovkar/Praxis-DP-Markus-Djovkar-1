@@ -160,6 +160,18 @@ ol.steps li{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:.6r
 ol.steps li::before{margin-bottom:0;font-size:1.25rem}
 ol.steps li>h3{grid-column:2}
 ol.steps li>p{grid-column:1/-1;margin-top:.3rem}
+
+/* Einheitlich mit Startseite: Fließtext 17 px, Zeilenabstand 1,5 (08.12.2026) */
+main,main p,main li{line-height:1.5}
+main .item p:not(.fkt),main .lead,main ol.steps li{font-size:1rem}
+
+/* Überschriften fein wie Psychotherapie-Seite (09.12.2026) */
+main h1{font-size:clamp(1.55rem,3vw,1.75rem)}
+main h2{font-size:clamp(1.25rem,1.8vw,1.4rem);font-weight:300;line-height:1.2;letter-spacing:-.02em;color:#0E4A52}
+@media (prefers-color-scheme:dark){main h2{color:var(--head)}}
+main section.tq h2,main section.dg h2{color:#fff;font-weight:600;letter-spacing:-.01em}
+main h2{font-weight:600;letter-spacing:-.01em;color:var(--head)}
+main section.tq h2,main section.dg h2{color:#fff}
 </style>
 </head>
 <body>
