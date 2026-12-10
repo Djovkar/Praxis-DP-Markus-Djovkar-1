@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.djovkar.com/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://www.djovkar.com/psychotherapie/</loc>
@@ -12,9 +12,14 @@
     <lastmod>2026-12-09</lastmod>
   </url>
   <url>
+    <loc>https://www.djovkar.com/supervision-coaching/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
     <loc>https://www.djovkar.com/gestalttherapie/</loc>
   </url>
   <url>
     <loc>https://www.djovkar.com/literatur/</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
 </urlset>
