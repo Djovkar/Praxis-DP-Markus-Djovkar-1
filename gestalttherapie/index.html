@@ -244,6 +244,19 @@ header.nav.open .menubtn .bars::before{top:0;transform:rotate(45deg)}
 header.nav.open .menubtn .bars::after{top:0;transform:rotate(-45deg)}
 }
 .menubtn .mtxt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* Kopfzeile am Handy exakt wie auf den anderen Seiten (17.12.2026) */
+@media (max-width:900px){header.nav .menubtn{padding:0 .9rem !important}}
+header.nav{border-bottom:1px solid #16707A}
+@media (max-width:600px){header.nav .brand{font-size:1.05rem}header.nav .brand small{font-size:.58rem}}
+/* Pfad oben wie auf den anderen Unterseiten (17.12.2026) */
+main .kicker{font-weight:400 !important;font-size:.74rem;letter-spacing:.18em}
+main .kicker::before{display:none !important}
+main .kicker a{text-decoration:none !important}
+main .kicker a:hover{text-decoration:underline !important}
+/* Menüschrift oben wie auf der Startseite (17.12.2026) */
+@media (min-width:901px){header.nav #mainmenu{gap:1.4rem !important}header.nav #mainmenu>li>a{font-size:16px !important;font-weight:500 !important}}
+/* Einleitung oben einheitlich (17.12.2026) */
+main .intro .lead{font-size:16px !important;line-height:1.6 !important}
 </style>
 </head>
 <body>
@@ -256,7 +269,7 @@ header.nav.open .menubtn .bars::after{top:0;transform:rotate(-45deg)}
 <main id="inhalt">
 
 <section class="p2 intro"><div class="wrap">
-  <p class="kicker"><a href="../">Startseite</a>&nbsp;/&nbsp;Gestalttherapie</p>
+  <p class="kicker"><a href="../">Startseite</a> &nbsp;/&nbsp; Gestalttherapie</p>
   <div class="introgrid mitenso">
     <h1>Gestalttherapie</h1>
     <p class="lead">Die Gestalttherapie entstand in den 1940er und 1950er Jahren um Fritz und Laura Perls und Paul Goodman. Ihre Wurzeln liegen in Psychoanalyse, Gestaltpsychologie und Existenzphilosophie, geprägt auch von Feldtheorie und Zen. Im Mittelpunkt steht der Kontakt: wie ein Mensch mit sich und seiner Umwelt in Berührung kommt und wo er sich dabei selbst unterbricht.</p>
